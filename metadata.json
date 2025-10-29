@@ -1,0 +1,7 @@
+{
+  "name": "HSE Checklist Pro",
+  "description": "A smart digital tool to help safety supervisors, inspectors, and project managers conduct site inspections quickly, accurately, and professionally. The app digitizes traditional Health, Safety, and Environment (HSE) checklists, making them interactive, color-coded, and action-oriented.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
